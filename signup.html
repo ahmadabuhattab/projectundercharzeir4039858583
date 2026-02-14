@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign up for updates from Misk Islamic Society of Canada. Get news about programs, events, and community activities.">
+  <meta property="og:title" content="Sign Up | Misk Islamic Society of Canada">
+  <meta property="og:description" content="Get news from Misk Islamic Society of Canada in your inbox.">
+  <meta property="og:url" content="https://misk.ngo/signup">
+  <meta property="og:type" content="website">
+  <title>Sign Up | Misk Islamic Society of Canada</title>
+  <link rel="icon" type="image/png" href="https://misk.ngo/wp-content/uploads/2020/12/cropped-misk_logo_512x512-32x32.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== HEADER ====== -->
+  <header class="header" id="header">
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <img src="https://misk.ngo/wp-content/uploads/2020/12/Misk_Final_Logo_69x100.png" alt="Misk Logo" width="69" height="100">
+        <div class="logo-text">
+          Misk
+          <span>Islamic Society of Canada</span>
+        </div>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="get-involved.html" class="nav-link">Get Involved</a>
+        <a href="partnerships.html" class="nav-link">Partnerships</a>
+        <a href="signup.html" class="nav-link btn-nav active">Sign Up</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <div class="mobile-nav-overlay" id="navOverlay"></div>
+    </div>
+  </header>
+
+  <!-- ====== FORM SECTION ====== -->
+  <section class="form-section">
+    <div class="container">
+      <div class="form-container reveal-scale">
+        <div class="text-center mb-3">
+          <img src="https://misk.ngo/wp-content/uploads/2020/12/Misk_Final_Logo_69x100.png" alt="Misk Logo" width="55" height="80" style="margin: 0 auto 16px;" loading="lazy">
+        </div>
+        <h2>Sign up for updates!</h2>
+        <p class="form-desc">Get news from Misk Islamic Society of Canada in your inbox.</p>
+
+        <form id="signupForm" novalidate>
+          <div class="form-group" id="emailGroup">
+            <label for="email">Email Address <span class="required">*</span></label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+            <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+          </div>
+
+          <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input type="text" id="firstName" name="firstName" placeholder="First Name" autocomplete="given-name">
+          </div>
+
+          <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input type="text" id="lastName" name="lastName" placeholder="Last Name" autocomplete="family-name">
+          </div>
+
+          <button type="submit" class="btn-submit">Sign Up!</button>
+
+          <p class="gdpr-text">By submitting this form, you are consenting to receive marketing emails from: Misk Islamic Society of Canada, 1425, 3888 Duke of York Blvd, Mississauga, ON, Ontario, L5B 4P5, CA, <a href="https://www.misk.ngo" target="_blank" rel="noopener" style="color: var(--primary-dark);">https://www.misk.ngo</a>. You can revoke your consent to receive emails at any time by using the SafeUnsubscribe link found at the bottom of every email.</p>
+        </form>
+
+        <!-- Success message (hidden by default) -->
+        <div id="successMessage" style="display: none; text-align: center; padding: 32px 0;">
+          <div style="width: 64px; height: 64px; border-radius: 50%; background: rgba(44,221,187,0.15); margin: 0 auto 16px; display: flex; align-items: center; justify-content: center;">
+            <svg viewBox="0 0 24 24" fill="none" stroke="#1fb89b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" width="32" height="32"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <h3 style="font-size: 1.5rem; font-weight: 700; color: var(--dark); margin-bottom: 8px;">Thank You!</h3>
+          <p style="color: var(--text-light); font-size: 1rem;">You have been successfully signed up for updates from Misk Islamic Society of Canada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="https://misk.ngo/wp-content/uploads/2020/12/Misk_Final_Logo_69x100.png" alt="Misk Logo" width="69" height="100" loading="lazy">
+            <div class="logo-text">
+              Misk
+              <span>Islamic Society of Canada</span>
+            </div>
+          </a>
+          <p>Empowering Canadian Muslim Youth Through Islamic Tarbiya. Building the leaders of tomorrow through faith, community, and education.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/misksociety/" target="_blank" rel="noopener" class="social-link" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/misksociety/?hl=en" target="_blank" rel="noopener" class="social-link" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://ca.linkedin.com/company/misk-islamic-society-of-canada" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="get-involved.html">Get Involved</a>
+            <a href="partnerships.html">Partnerships</a>
+            <a href="signup.html">Newsletter</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Get Involved</h4>
+          <div class="footer-links">
+            <a href="get-involved.html">Volunteer With Us</a>
+            <a href="get-involved.html">Sponsor Us</a>
+            <a href="get-involved.html">Partner With Us</a>
+            <a href="mailto:info@misk.ngo">Volunteer with us</a>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact Us</h4>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <a href="mailto:info@misk.ngo">info@misk.ngo</a>
+          </div>
+          <div class="contact-item">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:4165782631">416.578.2631</a>
+          </div>
+          <a href="signup.html" class="btn btn-primary btn-sm mt-2">Newsletter Sign Up</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2025 Misk Islamic Society of Canada. All rights reserved.</p>
+        <p><a href="mailto:info@misk.ngo">Volunteer with us</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====== SCRIPTS ====== -->
+  <script>
+    // Mobile nav toggle
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+    const navOverlay = document.getElementById('navOverlay');
+
+    function toggleNav() {
+      hamburger.classList.toggle('active');
+      nav.classList.toggle('active');
+      navOverlay.classList.toggle('active');
+      document.body.style.overflow = nav.classList.contains('active') ? 'hidden' : '';
+    }
+
+    hamburger.addEventListener('click', toggleNav);
+    navOverlay.addEventListener('click', toggleNav);
+
+    nav.querySelectorAll('.nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        if (nav.classList.contains('active')) toggleNav();
+      });
+    });
+
+    // Sticky header
+    const header = document.getElementById('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 50) {
+        header.classList.add('scrolled');
+      } else {
+        header.classList.remove('scrolled');
+      }
+    }, { passive: true });
+
+    // Scroll reveal
+    const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .reveal-scale');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+
+    // Form validation
+    const form = document.getElementById('signupForm');
+    const emailInput = document.getElementById('email');
+    const emailGroup = document.getElementById('emailGroup');
+    const emailError = document.getElementById('emailError');
+    const successMessage = document.getElementById('successMessage');
+
+    function validateEmail(email) {
+      const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      return re.test(email);
+    }
+
+    emailInput.addEventListener('input', () => {
+      if (emailGroup.classList.contains('error')) {
+        if (validateEmail(emailInput.value)) {
+          emailGroup.classList.remove('error');
+        }
+      }
+    });
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      // Validate email
+      if (!validateEmail(emailInput.value)) {
+        emailGroup.classList.add('error');
+        emailInput.focus();
+        return;
+      }
+
+      emailGroup.classList.remove('error');
+
+      // Show success message
+      form.style.display = 'none';
+      successMessage.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
